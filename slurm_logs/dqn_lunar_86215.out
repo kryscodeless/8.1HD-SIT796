@@ -1,0 +1,395 @@
+=== LunarLander-v3 variant=dqn seed=0 ===
+[dqn seed=0] step=8241 ep=25 mean_ret(25)=-142.6 eps=0.050
+[dqn seed=0] step=20098 ep=50 mean_ret(25)=-154.6 eps=0.050
+[dqn seed=0] step=40991 ep=75 mean_ret(25)=-12.1 eps=0.050
+[dqn seed=0] step=61007 ep=100 mean_ret(25)=-38.5 eps=0.050
+[dqn seed=0] step=72195 ep=125 mean_ret(25)=40.0 eps=0.050
+[dqn seed=0] step=83049 ep=150 mean_ret(25)=-27.4 eps=0.050
+[dqn seed=0] step=94456 ep=175 mean_ret(25)=-13.4 eps=0.050
+[dqn seed=0] step=109389 ep=200 mean_ret(25)=167.5 eps=0.050
+[dqn seed=0] step=123463 ep=225 mean_ret(25)=179.0 eps=0.050
+[dqn seed=0] step=134157 ep=250 mean_ret(25)=204.4 eps=0.050
+[dqn seed=0] step=143749 ep=275 mean_ret(25)=244.6 eps=0.050
+[dqn seed=0] step=151343 ep=300 mean_ret(25)=246.4 eps=0.050
+[dqn seed=0] step=158611 ep=325 mean_ret(25)=232.9 eps=0.050
+[dqn seed=0] step=165595 ep=350 mean_ret(25)=242.9 eps=0.050
+[dqn seed=0] step=172855 ep=375 mean_ret(25)=255.7 eps=0.050
+[dqn seed=0] step=181348 ep=400 mean_ret(25)=194.0 eps=0.050
+[dqn seed=0] step=188193 ep=425 mean_ret(25)=236.8 eps=0.050
+[dqn seed=0] step=194729 ep=450 mean_ret(25)=226.5 eps=0.050
+Saved: ./logs/LunarLander-v3_dqn_seed0.npz  (464 episodes)
+=== LunarLander-v3 variant=dqn seed=1 ===
+[dqn seed=1] step=4116 ep=25 mean_ret(25)=-223.2 eps=0.050
+[dqn seed=1] step=18172 ep=50 mean_ret(25)=-147.8 eps=0.050
+[dqn seed=1] step=36208 ep=75 mean_ret(25)=-106.3 eps=0.050
+[dqn seed=1] step=59576 ep=100 mean_ret(25)=-80.0 eps=0.050
+[dqn seed=1] step=76908 ep=125 mean_ret(25)=-151.5 eps=0.050
+[dqn seed=1] step=88688 ep=150 mean_ret(25)=-153.6 eps=0.050
+[dqn seed=1] step=108657 ep=175 mean_ret(25)=-98.0 eps=0.050
+[dqn seed=1] step=128968 ep=200 mean_ret(25)=-81.4 eps=0.050
+[dqn seed=1] step=149786 ep=225 mean_ret(25)=-17.8 eps=0.050
+[dqn seed=1] step=162021 ep=250 mean_ret(25)=10.7 eps=0.050
+[dqn seed=1] step=174501 ep=275 mean_ret(25)=115.4 eps=0.050
+[dqn seed=1] step=187612 ep=300 mean_ret(25)=203.3 eps=0.050
+[dqn seed=1] step=199927 ep=325 mean_ret(25)=171.7 eps=0.050
+Saved: ./logs/LunarLander-v3_dqn_seed1.npz  (325 episodes)
+=== LunarLander-v3 variant=dqn seed=2 ===
+[dqn seed=2] step=6866 ep=25 mean_ret(25)=-179.9 eps=0.050
+[dqn seed=2] step=20583 ep=50 mean_ret(25)=-0.2 eps=0.050
+[dqn seed=2] step=26996 ep=75 mean_ret(25)=-49.5 eps=0.050
+[dqn seed=2] step=42616 ep=100 mean_ret(25)=72.0 eps=0.050
+[dqn seed=2] step=58421 ep=125 mean_ret(25)=22.9 eps=0.050
+[dqn seed=2] step=73719 ep=150 mean_ret(25)=151.0 eps=0.050
+[dqn seed=2] step=87514 ep=175 mean_ret(25)=165.2 eps=0.050
+[dqn seed=2] step=98776 ep=200 mean_ret(25)=188.1 eps=0.050
+[dqn seed=2] step=109210 ep=225 mean_ret(25)=147.6 eps=0.050
+[dqn seed=2] step=117822 ep=250 mean_ret(25)=158.4 eps=0.050
+[dqn seed=2] step=125685 ep=275 mean_ret(25)=85.9 eps=0.050
+[dqn seed=2] step=136083 ep=300 mean_ret(25)=137.9 eps=0.050
+[dqn seed=2] step=145169 ep=325 mean_ret(25)=254.5 eps=0.050
+[dqn seed=2] step=154781 ep=350 mean_ret(25)=246.2 eps=0.050
+[dqn seed=2] step=163753 ep=375 mean_ret(25)=190.1 eps=0.050
+[dqn seed=2] step=170807 ep=400 mean_ret(25)=238.3 eps=0.050
+[dqn seed=2] step=180741 ep=425 mean_ret(25)=137.6 eps=0.050
+[dqn seed=2] step=188057 ep=450 mean_ret(25)=158.6 eps=0.050
+[dqn seed=2] step=195443 ep=475 mean_ret(25)=148.5 eps=0.050
+Saved: ./logs/LunarLander-v3_dqn_seed2.npz  (486 episodes)
+=== LunarLander-v3 variant=dqn seed=3 ===
+[dqn seed=3] step=5373 ep=25 mean_ret(25)=-208.5 eps=0.050
+[dqn seed=3] step=14193 ep=50 mean_ret(25)=-104.4 eps=0.050
+[dqn seed=3] step=33349 ep=75 mean_ret(25)=-101.3 eps=0.050
+[dqn seed=3] step=56418 ep=100 mean_ret(25)=-59.9 eps=0.050
+[dqn seed=3] step=77567 ep=125 mean_ret(25)=-92.0 eps=0.050
+[dqn seed=3] step=96134 ep=150 mean_ret(25)=-37.7 eps=0.050
+[dqn seed=3] step=114369 ep=175 mean_ret(25)=-64.0 eps=0.050
+[dqn seed=3] step=127196 ep=200 mean_ret(25)=77.9 eps=0.050
+[dqn seed=3] step=135181 ep=225 mean_ret(25)=12.1 eps=0.050
+[dqn seed=3] step=147750 ep=250 mean_ret(25)=149.1 eps=0.050
+[dqn seed=3] step=156937 ep=275 mean_ret(25)=76.3 eps=0.050
+[dqn seed=3] step=167053 ep=300 mean_ret(25)=90.0 eps=0.050
+[dqn seed=3] step=178090 ep=325 mean_ret(25)=220.5 eps=0.050
+[dqn seed=3] step=187929 ep=350 mean_ret(25)=195.0 eps=0.050
+[dqn seed=3] step=197864 ep=375 mean_ret(25)=164.1 eps=0.050
+Saved: ./logs/LunarLander-v3_dqn_seed3.npz  (380 episodes)
+=== LunarLander-v3 variant=dqn seed=4 ===
+[dqn seed=4] step=3783 ep=25 mean_ret(25)=-178.7 eps=0.050
+[dqn seed=4] step=16941 ep=50 mean_ret(25)=-99.0 eps=0.050
+[dqn seed=4] step=39219 ep=75 mean_ret(25)=-59.1 eps=0.050
+[dqn seed=4] step=61221 ep=100 mean_ret(25)=-32.7 eps=0.050
+[dqn seed=4] step=83695 ep=125 mean_ret(25)=-112.1 eps=0.050
+[dqn seed=4] step=100322 ep=150 mean_ret(25)=-14.2 eps=0.050
+[dqn seed=4] step=109781 ep=175 mean_ret(25)=16.0 eps=0.050
+[dqn seed=4] step=121594 ep=200 mean_ret(25)=69.3 eps=0.050
+[dqn seed=4] step=135424 ep=225 mean_ret(25)=178.3 eps=0.050
+[dqn seed=4] step=152874 ep=250 mean_ret(25)=121.3 eps=0.050
+[dqn seed=4] step=166797 ep=275 mean_ret(25)=94.5 eps=0.050
+[dqn seed=4] step=179768 ep=300 mean_ret(25)=214.2 eps=0.050
+[dqn seed=4] step=189099 ep=325 mean_ret(25)=193.2 eps=0.050
+[dqn seed=4] step=198532 ep=350 mean_ret(25)=139.9 eps=0.050
+Saved: ./logs/LunarLander-v3_dqn_seed4.npz  (354 episodes)
+=== LunarLander-v3 variant=dqn seed=5 ===
+[dqn seed=5] step=5700 ep=25 mean_ret(25)=-202.9 eps=0.050
+[dqn seed=5] step=22581 ep=50 mean_ret(25)=-131.5 eps=0.050
+[dqn seed=5] step=43717 ep=75 mean_ret(25)=-78.8 eps=0.050
+[dqn seed=5] step=61211 ep=100 mean_ret(25)=-132.1 eps=0.050
+[dqn seed=5] step=83140 ep=125 mean_ret(25)=-64.4 eps=0.050
+[dqn seed=5] step=102355 ep=150 mean_ret(25)=-115.5 eps=0.050
+[dqn seed=5] step=122310 ep=175 mean_ret(25)=-79.3 eps=0.050
+[dqn seed=5] step=133326 ep=200 mean_ret(25)=-54.0 eps=0.050
+[dqn seed=5] step=139682 ep=225 mean_ret(25)=-42.1 eps=0.050
+[dqn seed=5] step=151453 ep=250 mean_ret(25)=89.0 eps=0.050
+[dqn seed=5] step=170521 ep=275 mean_ret(25)=168.6 eps=0.050
+[dqn seed=5] step=186741 ep=300 mean_ret(25)=156.6 eps=0.050
+Saved: ./logs/LunarLander-v3_dqn_seed5.npz  (321 episodes)
+=== LunarLander-v3 variant=dqn seed=6 ===
+[dqn seed=6] step=6216 ep=25 mean_ret(25)=-246.3 eps=0.050
+[dqn seed=6] step=23516 ep=50 mean_ret(25)=-80.5 eps=0.050
+[dqn seed=6] step=46896 ep=75 mean_ret(25)=-40.6 eps=0.050
+[dqn seed=6] step=70180 ep=100 mean_ret(25)=-74.2 eps=0.050
+[dqn seed=6] step=82840 ep=125 mean_ret(25)=74.0 eps=0.050
+[dqn seed=6] step=89751 ep=150 mean_ret(25)=64.1 eps=0.050
+[dqn seed=6] step=97843 ep=175 mean_ret(25)=90.7 eps=0.050
+[dqn seed=6] step=108119 ep=200 mean_ret(25)=195.8 eps=0.050
+[dqn seed=6] step=121232 ep=225 mean_ret(25)=218.7 eps=0.050
+[dqn seed=6] step=130896 ep=250 mean_ret(25)=213.1 eps=0.050
+[dqn seed=6] step=141301 ep=275 mean_ret(25)=202.8 eps=0.050
+[dqn seed=6] step=149949 ep=300 mean_ret(25)=190.7 eps=0.050
+[dqn seed=6] step=156848 ep=325 mean_ret(25)=156.9 eps=0.050
+[dqn seed=6] step=165366 ep=350 mean_ret(25)=157.6 eps=0.050
+[dqn seed=6] step=175640 ep=375 mean_ret(25)=223.6 eps=0.050
+[dqn seed=6] step=183750 ep=400 mean_ret(25)=192.7 eps=0.050
+[dqn seed=6] step=190590 ep=425 mean_ret(25)=198.8 eps=0.050
+[dqn seed=6] step=199973 ep=450 mean_ret(25)=167.5 eps=0.050
+Saved: ./logs/LunarLander-v3_dqn_seed6.npz  (450 episodes)
+=== LunarLander-v3 variant=dqn seed=7 ===
+[dqn seed=7] step=7458 ep=25 mean_ret(25)=-209.4 eps=0.050
+[dqn seed=7] step=18229 ep=50 mean_ret(25)=-85.4 eps=0.050
+[dqn seed=7] step=36958 ep=75 mean_ret(25)=-46.4 eps=0.050
+[dqn seed=7] step=56855 ep=100 mean_ret(25)=-58.0 eps=0.050
+[dqn seed=7] step=72899 ep=125 mean_ret(25)=-66.2 eps=0.050
+[dqn seed=7] step=88886 ep=150 mean_ret(25)=5.6 eps=0.050
+[dqn seed=7] step=103542 ep=175 mean_ret(25)=180.3 eps=0.050
+[dqn seed=7] step=114171 ep=200 mean_ret(25)=119.9 eps=0.050
+[dqn seed=7] step=128465 ep=225 mean_ret(25)=170.7 eps=0.050
+[dqn seed=7] step=136183 ep=250 mean_ret(25)=156.2 eps=0.050
+[dqn seed=7] step=144848 ep=275 mean_ret(25)=59.5 eps=0.050
+[dqn seed=7] step=155466 ep=300 mean_ret(25)=81.4 eps=0.050
+[dqn seed=7] step=165595 ep=325 mean_ret(25)=222.7 eps=0.050
+[dqn seed=7] step=174691 ep=350 mean_ret(25)=197.3 eps=0.050
+[dqn seed=7] step=181198 ep=375 mean_ret(25)=147.5 eps=0.050
+[dqn seed=7] step=187436 ep=400 mean_ret(25)=94.8 eps=0.050
+[dqn seed=7] step=194336 ep=425 mean_ret(25)=88.5 eps=0.050
+Saved: ./logs/LunarLander-v3_dqn_seed7.npz  (443 episodes)
+=== LunarLander-v3 variant=dqn seed=8 ===
+[dqn seed=8] step=6227 ep=25 mean_ret(25)=-151.6 eps=0.050
+[dqn seed=8] step=21687 ep=50 mean_ret(25)=-80.7 eps=0.050
+[dqn seed=8] step=38300 ep=75 mean_ret(25)=97.8 eps=0.050
+[dqn seed=8] step=49397 ep=100 mean_ret(25)=46.0 eps=0.050
+[dqn seed=8] step=60822 ep=125 mean_ret(25)=100.0 eps=0.050
+[dqn seed=8] step=75046 ep=150 mean_ret(25)=112.1 eps=0.050
+[dqn seed=8] step=85191 ep=175 mean_ret(25)=236.0 eps=0.050
+[dqn seed=8] step=95284 ep=200 mean_ret(25)=162.0 eps=0.050
+[dqn seed=8] step=103314 ep=225 mean_ret(25)=22.9 eps=0.050
+[dqn seed=8] step=115236 ep=250 mean_ret(25)=120.0 eps=0.050
+[dqn seed=8] step=124969 ep=275 mean_ret(25)=189.2 eps=0.050
+[dqn seed=8] step=134783 ep=300 mean_ret(25)=225.4 eps=0.050
+[dqn seed=8] step=144363 ep=325 mean_ret(25)=248.9 eps=0.050
+[dqn seed=8] step=154008 ep=350 mean_ret(25)=125.6 eps=0.050
+[dqn seed=8] step=163042 ep=375 mean_ret(25)=218.6 eps=0.050
+[dqn seed=8] step=171262 ep=400 mean_ret(25)=199.3 eps=0.050
+[dqn seed=8] step=178281 ep=425 mean_ret(25)=264.9 eps=0.050
+[dqn seed=8] step=186325 ep=450 mean_ret(25)=221.6 eps=0.050
+[dqn seed=8] step=196434 ep=475 mean_ret(25)=196.8 eps=0.050
+Saved: ./logs/LunarLander-v3_dqn_seed8.npz  (485 episodes)
+=== LunarLander-v3 variant=dqn seed=9 ===
+[dqn seed=9] step=4727 ep=25 mean_ret(25)=-154.2 eps=0.050
+[dqn seed=9] step=23971 ep=50 mean_ret(25)=-112.2 eps=0.050
+[dqn seed=9] step=46247 ep=75 mean_ret(25)=-11.6 eps=0.050
+[dqn seed=9] step=63995 ep=100 mean_ret(25)=-14.8 eps=0.050
+[dqn seed=9] step=81638 ep=125 mean_ret(25)=48.1 eps=0.050
+[dqn seed=9] step=96314 ep=150 mean_ret(25)=85.3 eps=0.050
+[dqn seed=9] step=107865 ep=175 mean_ret(25)=97.2 eps=0.050
+[dqn seed=9] step=119852 ep=200 mean_ret(25)=115.8 eps=0.050
+[dqn seed=9] step=131524 ep=225 mean_ret(25)=159.9 eps=0.050
+[dqn seed=9] step=138528 ep=250 mean_ret(25)=173.8 eps=0.050
+[dqn seed=9] step=146963 ep=275 mean_ret(25)=161.8 eps=0.050
+[dqn seed=9] step=155500 ep=300 mean_ret(25)=198.1 eps=0.050
+[dqn seed=9] step=163896 ep=325 mean_ret(25)=228.4 eps=0.050
+[dqn seed=9] step=175074 ep=350 mean_ret(25)=170.0 eps=0.050
+[dqn seed=9] step=182962 ep=375 mean_ret(25)=236.6 eps=0.050
+[dqn seed=9] step=191069 ep=400 mean_ret(25)=239.1 eps=0.050
+[dqn seed=9] step=198486 ep=425 mean_ret(25)=220.3 eps=0.050
+Saved: ./logs/LunarLander-v3_dqn_seed9.npz  (429 episodes)
+=== LunarLander-v3 variant=ddqn_per seed=0 ===
+[ddqn_per seed=0] step=4930 ep=25 mean_ret(25)=-231.5 eps=0.050
+[ddqn_per seed=0] step=11406 ep=50 mean_ret(25)=-57.4 eps=0.050
+[ddqn_per seed=0] step=14321 ep=75 mean_ret(25)=-78.0 eps=0.050
+[ddqn_per seed=0] step=20632 ep=100 mean_ret(25)=-82.1 eps=0.050
+[ddqn_per seed=0] step=26381 ep=125 mean_ret(25)=-165.2 eps=0.050
+[ddqn_per seed=0] step=38064 ep=150 mean_ret(25)=-144.2 eps=0.050
+[ddqn_per seed=0] step=57509 ep=175 mean_ret(25)=-51.2 eps=0.050
+[ddqn_per seed=0] step=72892 ep=200 mean_ret(25)=-50.2 eps=0.050
+[ddqn_per seed=0] step=86378 ep=225 mean_ret(25)=-52.2 eps=0.050
+[ddqn_per seed=0] step=91016 ep=250 mean_ret(25)=-534.0 eps=0.050
+[ddqn_per seed=0] step=96779 ep=275 mean_ret(25)=-224.9 eps=0.050
+[ddqn_per seed=0] step=108455 ep=300 mean_ret(25)=-87.1 eps=0.050
+[ddqn_per seed=0] step=118043 ep=325 mean_ret(25)=-115.7 eps=0.050
+[ddqn_per seed=0] step=132966 ep=350 mean_ret(25)=-1.0 eps=0.050
+[ddqn_per seed=0] step=145153 ep=375 mean_ret(25)=33.9 eps=0.050
+[ddqn_per seed=0] step=154464 ep=400 mean_ret(25)=-187.3 eps=0.050
+[ddqn_per seed=0] step=164515 ep=425 mean_ret(25)=-192.2 eps=0.050
+[ddqn_per seed=0] step=175834 ep=450 mean_ret(25)=39.0 eps=0.050
+[ddqn_per seed=0] step=186848 ep=475 mean_ret(25)=154.0 eps=0.050
+Saved: ./logs/LunarLander-v3_ddqn_per_seed0.npz  (497 episodes)
+=== LunarLander-v3 variant=ddqn_per seed=1 ===
+[ddqn_per seed=1] step=3692 ep=25 mean_ret(25)=-243.5 eps=0.050
+[ddqn_per seed=1] step=11628 ep=50 mean_ret(25)=-83.3 eps=0.050
+[ddqn_per seed=1] step=19195 ep=75 mean_ret(25)=-126.0 eps=0.050
+[ddqn_per seed=1] step=33820 ep=100 mean_ret(25)=-77.1 eps=0.050
+[ddqn_per seed=1] step=42759 ep=125 mean_ret(25)=-11.6 eps=0.050
+[ddqn_per seed=1] step=54355 ep=150 mean_ret(25)=-0.5 eps=0.050
+[ddqn_per seed=1] step=66689 ep=175 mean_ret(25)=-26.0 eps=0.050
+[ddqn_per seed=1] step=76889 ep=200 mean_ret(25)=67.5 eps=0.050
+[ddqn_per seed=1] step=88663 ep=225 mean_ret(25)=112.2 eps=0.050
+[ddqn_per seed=1] step=98643 ep=250 mean_ret(25)=115.0 eps=0.050
+[ddqn_per seed=1] step=105687 ep=275 mean_ret(25)=8.7 eps=0.050
+[ddqn_per seed=1] step=115318 ep=300 mean_ret(25)=150.0 eps=0.050
+[ddqn_per seed=1] step=125935 ep=325 mean_ret(25)=148.8 eps=0.050
+[ddqn_per seed=1] step=135532 ep=350 mean_ret(25)=208.8 eps=0.050
+[ddqn_per seed=1] step=144301 ep=375 mean_ret(25)=75.4 eps=0.050
+[ddqn_per seed=1] step=153425 ep=400 mean_ret(25)=189.4 eps=0.050
+[ddqn_per seed=1] step=163848 ep=425 mean_ret(25)=160.2 eps=0.050
+[ddqn_per seed=1] step=172704 ep=450 mean_ret(25)=93.3 eps=0.050
+[ddqn_per seed=1] step=181983 ep=475 mean_ret(25)=183.2 eps=0.050
+[ddqn_per seed=1] step=191492 ep=500 mean_ret(25)=44.1 eps=0.050
+Saved: ./logs/LunarLander-v3_ddqn_per_seed1.npz  (522 episodes)
+=== LunarLander-v3 variant=ddqn_per seed=2 ===
+[ddqn_per seed=2] step=3741 ep=25 mean_ret(25)=-212.3 eps=0.050
+[ddqn_per seed=2] step=17214 ep=50 mean_ret(25)=26.7 eps=0.050
+[ddqn_per seed=2] step=26357 ep=75 mean_ret(25)=-15.0 eps=0.050
+[ddqn_per seed=2] step=39669 ep=100 mean_ret(25)=17.7 eps=0.050
+[ddqn_per seed=2] step=49339 ep=125 mean_ret(25)=101.3 eps=0.050
+[ddqn_per seed=2] step=59297 ep=150 mean_ret(25)=65.6 eps=0.050
+[ddqn_per seed=2] step=68498 ep=175 mean_ret(25)=-12.1 eps=0.050
+[ddqn_per seed=2] step=75299 ep=200 mean_ret(25)=-136.3 eps=0.050
+[ddqn_per seed=2] step=87133 ep=225 mean_ret(25)=113.1 eps=0.050
+[ddqn_per seed=2] step=98846 ep=250 mean_ret(25)=169.3 eps=0.050
+[ddqn_per seed=2] step=108708 ep=275 mean_ret(25)=155.5 eps=0.050
+[ddqn_per seed=2] step=118575 ep=300 mean_ret(25)=94.3 eps=0.050
+[ddqn_per seed=2] step=126734 ep=325 mean_ret(25)=30.4 eps=0.050
+[ddqn_per seed=2] step=135866 ep=350 mean_ret(25)=-34.0 eps=0.050
+[ddqn_per seed=2] step=144084 ep=375 mean_ret(25)=46.8 eps=0.050
+[ddqn_per seed=2] step=151030 ep=400 mean_ret(25)=55.8 eps=0.050
+[ddqn_per seed=2] step=158812 ep=425 mean_ret(25)=44.9 eps=0.050
+[ddqn_per seed=2] step=171089 ep=450 mean_ret(25)=49.6 eps=0.050
+[ddqn_per seed=2] step=181901 ep=475 mean_ret(25)=192.6 eps=0.050
+[ddqn_per seed=2] step=191200 ep=500 mean_ret(25)=205.5 eps=0.050
+Saved: ./logs/LunarLander-v3_ddqn_per_seed2.npz  (523 episodes)
+=== LunarLander-v3 variant=ddqn_per seed=3 ===
+[ddqn_per seed=3] step=5727 ep=25 mean_ret(25)=-223.7 eps=0.050
+[ddqn_per seed=3] step=17409 ep=50 mean_ret(25)=-136.5 eps=0.050
+[ddqn_per seed=3] step=28008 ep=75 mean_ret(25)=-171.8 eps=0.050
+[ddqn_per seed=3] step=46801 ep=100 mean_ret(25)=-80.1 eps=0.050
+[ddqn_per seed=3] step=68647 ep=125 mean_ret(25)=-141.4 eps=0.050
+[ddqn_per seed=3] step=84295 ep=150 mean_ret(25)=-192.0 eps=0.050
+[ddqn_per seed=3] step=98132 ep=175 mean_ret(25)=-37.9 eps=0.050
+[ddqn_per seed=3] step=117838 ep=200 mean_ret(25)=-34.5 eps=0.050
+[ddqn_per seed=3] step=131063 ep=225 mean_ret(25)=103.3 eps=0.050
+[ddqn_per seed=3] step=144559 ep=250 mean_ret(25)=64.6 eps=0.050
+[ddqn_per seed=3] step=155626 ep=275 mean_ret(25)=61.2 eps=0.050
+[ddqn_per seed=3] step=166393 ep=300 mean_ret(25)=152.8 eps=0.050
+[ddqn_per seed=3] step=175739 ep=325 mean_ret(25)=119.6 eps=0.050
+[ddqn_per seed=3] step=184595 ep=350 mean_ret(25)=224.1 eps=0.050
+[ddqn_per seed=3] step=194395 ep=375 mean_ret(25)=225.5 eps=0.050
+Saved: ./logs/LunarLander-v3_ddqn_per_seed3.npz  (393 episodes)
+=== LunarLander-v3 variant=ddqn_per seed=4 ===
+[ddqn_per seed=4] step=2749 ep=25 mean_ret(25)=-201.8 eps=0.050
+[ddqn_per seed=4] step=7537 ep=50 mean_ret(25)=-70.9 eps=0.050
+[ddqn_per seed=4] step=11639 ep=75 mean_ret(25)=-77.7 eps=0.050
+[ddqn_per seed=4] step=15532 ep=100 mean_ret(25)=-105.3 eps=0.050
+[ddqn_per seed=4] step=27227 ep=125 mean_ret(25)=-195.9 eps=0.050
+[ddqn_per seed=4] step=36271 ep=150 mean_ret(25)=-94.8 eps=0.050
+[ddqn_per seed=4] step=51472 ep=175 mean_ret(25)=-168.3 eps=0.050
+[ddqn_per seed=4] step=58049 ep=200 mean_ret(25)=-202.8 eps=0.050
+[ddqn_per seed=4] step=71826 ep=225 mean_ret(25)=-110.8 eps=0.050
+[ddqn_per seed=4] step=84643 ep=250 mean_ret(25)=-123.3 eps=0.050
+[ddqn_per seed=4] step=99776 ep=275 mean_ret(25)=2.0 eps=0.050
+[ddqn_per seed=4] step=113749 ep=300 mean_ret(25)=-49.2 eps=0.050
+[ddqn_per seed=4] step=123011 ep=325 mean_ret(25)=-156.5 eps=0.050
+[ddqn_per seed=4] step=135056 ep=350 mean_ret(25)=58.9 eps=0.050
+[ddqn_per seed=4] step=149567 ep=375 mean_ret(25)=66.5 eps=0.050
+[ddqn_per seed=4] step=160244 ep=400 mean_ret(25)=77.5 eps=0.050
+[ddqn_per seed=4] step=173888 ep=425 mean_ret(25)=35.2 eps=0.050
+[ddqn_per seed=4] step=182411 ep=450 mean_ret(25)=26.9 eps=0.050
+[ddqn_per seed=4] step=188380 ep=475 mean_ret(25)=39.2 eps=0.050
+[ddqn_per seed=4] step=199967 ep=500 mean_ret(25)=2.2 eps=0.050
+Saved: ./logs/LunarLander-v3_ddqn_per_seed4.npz  (500 episodes)
+=== LunarLander-v3 variant=ddqn_per seed=5 ===
+[ddqn_per seed=5] step=3920 ep=25 mean_ret(25)=-187.2 eps=0.050
+[ddqn_per seed=5] step=6074 ep=50 mean_ret(25)=-304.6 eps=0.050
+[ddqn_per seed=5] step=7757 ep=75 mean_ret(25)=-417.5 eps=0.050
+[ddqn_per seed=5] step=9865 ep=100 mean_ret(25)=-326.5 eps=0.050
+[ddqn_per seed=5] step=11614 ep=125 mean_ret(25)=-365.7 eps=0.050
+[ddqn_per seed=5] step=13628 ep=150 mean_ret(25)=-454.8 eps=0.050
+[ddqn_per seed=5] step=15674 ep=175 mean_ret(25)=-456.3 eps=0.050
+[ddqn_per seed=5] step=18462 ep=200 mean_ret(25)=-536.0 eps=0.050
+[ddqn_per seed=5] step=21590 ep=225 mean_ret(25)=-447.7 eps=0.050
+[ddqn_per seed=5] step=25267 ep=250 mean_ret(25)=-356.0 eps=0.050
+[ddqn_per seed=5] step=30632 ep=275 mean_ret(25)=-364.3 eps=0.050
+[ddqn_per seed=5] step=35005 ep=300 mean_ret(25)=-437.6 eps=0.050
+[ddqn_per seed=5] step=39881 ep=325 mean_ret(25)=-414.2 eps=0.050
+[ddqn_per seed=5] step=49748 ep=350 mean_ret(25)=-396.1 eps=0.050
+[ddqn_per seed=5] step=61027 ep=375 mean_ret(25)=-646.0 eps=0.050
+[ddqn_per seed=5] step=72392 ep=400 mean_ret(25)=-902.5 eps=0.050
+[ddqn_per seed=5] step=80127 ep=425 mean_ret(25)=-516.0 eps=0.050
+[ddqn_per seed=5] step=92973 ep=450 mean_ret(25)=-342.0 eps=0.050
+[ddqn_per seed=5] step=99718 ep=475 mean_ret(25)=-452.8 eps=0.050
+[ddqn_per seed=5] step=103108 ep=500 mean_ret(25)=-361.8 eps=0.050
+[ddqn_per seed=5] step=107561 ep=525 mean_ret(25)=-372.2 eps=0.050
+[ddqn_per seed=5] step=118251 ep=550 mean_ret(25)=-462.0 eps=0.050
+[ddqn_per seed=5] step=128853 ep=575 mean_ret(25)=-471.5 eps=0.050
+[ddqn_per seed=5] step=136141 ep=600 mean_ret(25)=-484.9 eps=0.050
+[ddqn_per seed=5] step=143272 ep=625 mean_ret(25)=-517.7 eps=0.050
+[ddqn_per seed=5] step=153009 ep=650 mean_ret(25)=-646.2 eps=0.050
+[ddqn_per seed=5] step=163690 ep=675 mean_ret(25)=-673.9 eps=0.050
+[ddqn_per seed=5] step=170219 ep=700 mean_ret(25)=-374.7 eps=0.050
+[ddqn_per seed=5] step=176352 ep=725 mean_ret(25)=-280.0 eps=0.050
+[ddqn_per seed=5] step=184523 ep=750 mean_ret(25)=-272.6 eps=0.050
+[ddqn_per seed=5] step=191625 ep=775 mean_ret(25)=-181.5 eps=0.050
+[ddqn_per seed=5] step=198590 ep=800 mean_ret(25)=-333.9 eps=0.050
+Saved: ./logs/LunarLander-v3_ddqn_per_seed5.npz  (803 episodes)
+=== LunarLander-v3 variant=ddqn_per seed=6 ===
+[ddqn_per seed=6] step=6606 ep=25 mean_ret(25)=-209.0 eps=0.050
+[ddqn_per seed=6] step=18710 ep=50 mean_ret(25)=-128.6 eps=0.050
+[ddqn_per seed=6] step=38495 ep=75 mean_ret(25)=-52.2 eps=0.050
+[ddqn_per seed=6] step=54631 ep=100 mean_ret(25)=-4.3 eps=0.050
+[ddqn_per seed=6] step=67012 ep=125 mean_ret(25)=81.1 eps=0.050
+[ddqn_per seed=6] step=75957 ep=150 mean_ret(25)=95.7 eps=0.050
+[ddqn_per seed=6] step=87096 ep=175 mean_ret(25)=136.7 eps=0.050
+[ddqn_per seed=6] step=104182 ep=200 mean_ret(25)=106.9 eps=0.050
+[ddqn_per seed=6] step=120702 ep=225 mean_ret(25)=148.9 eps=0.050
+[ddqn_per seed=6] step=133914 ep=250 mean_ret(25)=52.8 eps=0.050
+[ddqn_per seed=6] step=150610 ep=275 mean_ret(25)=39.1 eps=0.050
+[ddqn_per seed=6] step=160522 ep=300 mean_ret(25)=243.8 eps=0.050
+[ddqn_per seed=6] step=169094 ep=325 mean_ret(25)=181.2 eps=0.050
+[ddqn_per seed=6] step=176453 ep=350 mean_ret(25)=129.0 eps=0.050
+[ddqn_per seed=6] step=186175 ep=375 mean_ret(25)=139.6 eps=0.050
+[ddqn_per seed=6] step=195191 ep=400 mean_ret(25)=214.6 eps=0.050
+Saved: ./logs/LunarLander-v3_ddqn_per_seed6.npz  (415 episodes)
+=== LunarLander-v3 variant=ddqn_per seed=7 ===
+[ddqn_per seed=7] step=3557 ep=25 mean_ret(25)=-184.8 eps=0.050
+[ddqn_per seed=7] step=14219 ep=50 mean_ret(25)=-215.1 eps=0.050
+[ddqn_per seed=7] step=26067 ep=75 mean_ret(25)=-72.7 eps=0.050
+[ddqn_per seed=7] step=38845 ep=100 mean_ret(25)=-179.3 eps=0.050
+[ddqn_per seed=7] step=49958 ep=125 mean_ret(25)=-91.3 eps=0.050
+[ddqn_per seed=7] step=68399 ep=150 mean_ret(25)=-49.0 eps=0.050
+[ddqn_per seed=7] step=84131 ep=175 mean_ret(25)=-101.2 eps=0.050
+[ddqn_per seed=7] step=97447 ep=200 mean_ret(25)=35.3 eps=0.050
+[ddqn_per seed=7] step=111756 ep=225 mean_ret(25)=82.2 eps=0.050
+[ddqn_per seed=7] step=128533 ep=250 mean_ret(25)=53.6 eps=0.050
+[ddqn_per seed=7] step=139919 ep=275 mean_ret(25)=97.5 eps=0.050
+[ddqn_per seed=7] step=154286 ep=300 mean_ret(25)=150.4 eps=0.050
+[ddqn_per seed=7] step=163926 ep=325 mean_ret(25)=145.7 eps=0.050
+[ddqn_per seed=7] step=176332 ep=350 mean_ret(25)=-41.0 eps=0.050
+[ddqn_per seed=7] step=189671 ep=375 mean_ret(25)=101.6 eps=0.050
+Saved: ./logs/LunarLander-v3_ddqn_per_seed7.npz  (395 episodes)
+=== LunarLander-v3 variant=ddqn_per seed=8 ===
+[ddqn_per seed=8] step=3107 ep=25 mean_ret(25)=-209.9 eps=0.050
+[ddqn_per seed=8] step=13951 ep=50 mean_ret(25)=-123.4 eps=0.050
+[ddqn_per seed=8] step=28728 ep=75 mean_ret(25)=-71.2 eps=0.050
+[ddqn_per seed=8] step=44323 ep=100 mean_ret(25)=-126.2 eps=0.050
+[ddqn_per seed=8] step=48057 ep=125 mean_ret(25)=-206.9 eps=0.050
+[ddqn_per seed=8] step=54838 ep=150 mean_ret(25)=-200.7 eps=0.050
+[ddqn_per seed=8] step=70546 ep=175 mean_ret(25)=-123.4 eps=0.050
+[ddqn_per seed=8] step=82306 ep=200 mean_ret(25)=-110.0 eps=0.050
+[ddqn_per seed=8] step=93953 ep=225 mean_ret(25)=-73.6 eps=0.050
+[ddqn_per seed=8] step=101250 ep=250 mean_ret(25)=-81.5 eps=0.050
+[ddqn_per seed=8] step=111886 ep=275 mean_ret(25)=-100.7 eps=0.050
+[ddqn_per seed=8] step=128519 ep=300 mean_ret(25)=52.3 eps=0.050
+[ddqn_per seed=8] step=140654 ep=325 mean_ret(25)=94.7 eps=0.050
+[ddqn_per seed=8] step=155081 ep=350 mean_ret(25)=83.9 eps=0.050
+[ddqn_per seed=8] step=169672 ep=375 mean_ret(25)=63.1 eps=0.050
+[ddqn_per seed=8] step=181014 ep=400 mean_ret(25)=152.1 eps=0.050
+[ddqn_per seed=8] step=190638 ep=425 mean_ret(25)=98.3 eps=0.050
+Saved: ./logs/LunarLander-v3_ddqn_per_seed8.npz  (448 episodes)
+=== LunarLander-v3 variant=ddqn_per seed=9 ===
+[ddqn_per seed=9] step=4371 ep=25 mean_ret(25)=-217.6 eps=0.050
+[ddqn_per seed=9] step=9188 ep=50 mean_ret(25)=-186.8 eps=0.050
+[ddqn_per seed=9] step=13749 ep=75 mean_ret(25)=-117.2 eps=0.050
+[ddqn_per seed=9] step=21654 ep=100 mean_ret(25)=-185.3 eps=0.050
+[ddqn_per seed=9] step=32690 ep=125 mean_ret(25)=-171.8 eps=0.050
+[ddqn_per seed=9] step=41940 ep=150 mean_ret(25)=-109.1 eps=0.050
+[ddqn_per seed=9] step=50622 ep=175 mean_ret(25)=-204.5 eps=0.050
+[ddqn_per seed=9] step=59133 ep=200 mean_ret(25)=-164.4 eps=0.050
+[ddqn_per seed=9] step=71616 ep=225 mean_ret(25)=-145.3 eps=0.050
+[ddqn_per seed=9] step=89644 ep=250 mean_ret(25)=-103.7 eps=0.050
+[ddqn_per seed=9] step=107346 ep=275 mean_ret(25)=-81.5 eps=0.050
+[ddqn_per seed=9] step=119560 ep=300 mean_ret(25)=-25.9 eps=0.050
+[ddqn_per seed=9] step=131922 ep=325 mean_ret(25)=-67.8 eps=0.050
+[ddqn_per seed=9] step=142665 ep=350 mean_ret(25)=-78.5 eps=0.050
+[ddqn_per seed=9] step=156165 ep=375 mean_ret(25)=-36.0 eps=0.050
+[ddqn_per seed=9] step=166389 ep=400 mean_ret(25)=-84.1 eps=0.050
+[ddqn_per seed=9] step=179049 ep=425 mean_ret(25)=-13.1 eps=0.050
+[ddqn_per seed=9] step=191062 ep=450 mean_ret(25)=14.0 eps=0.050
+Saved: ./logs/LunarLander-v3_ddqn_per_seed9.npz  (468 episodes)
+All LunarLander runs finished.

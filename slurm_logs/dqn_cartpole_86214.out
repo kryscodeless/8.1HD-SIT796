@@ -1,0 +1,425 @@
+=== CartPole-v1 variant=dqn seed=0 ===
+[dqn seed=0] step=568 ep=25 mean_ret(25)=22.8 eps=1.000
+[dqn seed=0] step=1086 ep=50 mean_ret(25)=20.7 eps=0.647
+[dqn seed=0] step=1387 ep=75 mean_ret(25)=12.0 eps=0.143
+[dqn seed=0] step=1739 ep=100 mean_ret(25)=14.1 eps=0.050
+[dqn seed=0] step=3324 ep=125 mean_ret(25)=63.4 eps=0.050
+[dqn seed=0] step=8947 ep=150 mean_ret(25)=224.9 eps=0.050
+[dqn seed=0] step=14170 ep=175 mean_ret(25)=208.9 eps=0.050
+[dqn seed=0] step=19261 ep=200 mean_ret(25)=203.6 eps=0.050
+[dqn seed=0] step=24230 ep=225 mean_ret(25)=198.8 eps=0.050
+[dqn seed=0] step=28775 ep=250 mean_ret(25)=181.8 eps=0.050
+[dqn seed=0] step=34105 ep=275 mean_ret(25)=213.2 eps=0.050
+[dqn seed=0] step=44136 ep=300 mean_ret(25)=401.2 eps=0.050
+Saved: ./logs/CartPole-v1_dqn_seed0.npz  (311 episodes)
+=== CartPole-v1 variant=dqn seed=1 ===
+[dqn seed=1] step=584 ep=25 mean_ret(25)=23.4 eps=1.000
+[dqn seed=1] step=1112 ep=50 mean_ret(25)=21.1 eps=0.568
+[dqn seed=1] step=1483 ep=75 mean_ret(25)=14.8 eps=0.088
+[dqn seed=1] step=2425 ep=100 mean_ret(25)=37.7 eps=0.050
+[dqn seed=1] step=6822 ep=125 mean_ret(25)=175.9 eps=0.050
+[dqn seed=1] step=10607 ep=150 mean_ret(25)=151.4 eps=0.050
+[dqn seed=1] step=14419 ep=175 mean_ret(25)=152.5 eps=0.050
+[dqn seed=1] step=18400 ep=200 mean_ret(25)=159.2 eps=0.050
+[dqn seed=1] step=23213 ep=225 mean_ret(25)=192.5 eps=0.050
+[dqn seed=1] step=28031 ep=250 mean_ret(25)=192.7 eps=0.050
+[dqn seed=1] step=34277 ep=275 mean_ret(25)=249.8 eps=0.050
+[dqn seed=1] step=39062 ep=300 mean_ret(25)=191.4 eps=0.050
+[dqn seed=1] step=42764 ep=325 mean_ret(25)=148.1 eps=0.050
+[dqn seed=1] step=46926 ep=350 mean_ret(25)=166.5 eps=0.050
+Saved: ./logs/CartPole-v1_dqn_seed1.npz  (365 episodes)
+=== CartPole-v1 variant=dqn seed=2 ===
+[dqn seed=2] step=654 ep=25 mean_ret(25)=26.2 eps=1.000
+[dqn seed=2] step=1149 ep=50 mean_ret(25)=19.8 eps=0.471
+[dqn seed=2] step=1418 ep=75 mean_ret(25)=10.8 eps=0.122
+[dqn seed=2] step=1695 ep=100 mean_ret(25)=11.1 eps=0.050
+[dqn seed=2] step=3891 ep=125 mean_ret(25)=87.8 eps=0.050
+[dqn seed=2] step=9457 ep=150 mean_ret(25)=222.6 eps=0.050
+[dqn seed=2] step=14569 ep=175 mean_ret(25)=204.5 eps=0.050
+[dqn seed=2] step=18902 ep=200 mean_ret(25)=173.3 eps=0.050
+[dqn seed=2] step=22635 ep=225 mean_ret(25)=149.3 eps=0.050
+[dqn seed=2] step=27071 ep=250 mean_ret(25)=177.4 eps=0.050
+[dqn seed=2] step=31506 ep=275 mean_ret(25)=177.4 eps=0.050
+[dqn seed=2] step=37743 ep=300 mean_ret(25)=249.5 eps=0.050
+[dqn seed=2] step=46419 ep=325 mean_ret(25)=347.0 eps=0.050
+Saved: ./logs/CartPole-v1_dqn_seed2.npz  (332 episodes)
+=== CartPole-v1 variant=dqn seed=3 ===
+[dqn seed=3] step=526 ep=25 mean_ret(25)=21.1 eps=1.000
+[dqn seed=3] step=1126 ep=50 mean_ret(25)=24.0 eps=0.529
+[dqn seed=3] step=1611 ep=75 mean_ret(25)=19.4 eps=0.050
+[dqn seed=3] step=6274 ep=100 mean_ret(25)=186.5 eps=0.050
+[dqn seed=3] step=10487 ep=125 mean_ret(25)=168.5 eps=0.050
+[dqn seed=3] step=14151 ep=150 mean_ret(25)=146.6 eps=0.050
+[dqn seed=3] step=17646 ep=175 mean_ret(25)=139.8 eps=0.050
+[dqn seed=3] step=21107 ep=200 mean_ret(25)=138.4 eps=0.050
+[dqn seed=3] step=24409 ep=225 mean_ret(25)=132.1 eps=0.050
+[dqn seed=3] step=28063 ep=250 mean_ret(25)=146.2 eps=0.050
+[dqn seed=3] step=31414 ep=275 mean_ret(25)=134.0 eps=0.050
+[dqn seed=3] step=34818 ep=300 mean_ret(25)=136.2 eps=0.050
+[dqn seed=3] step=39663 ep=325 mean_ret(25)=193.8 eps=0.050
+[dqn seed=3] step=49353 ep=350 mean_ret(25)=387.6 eps=0.050
+Saved: ./logs/CartPole-v1_dqn_seed3.npz  (352 episodes)
+=== CartPole-v1 variant=dqn seed=4 ===
+[dqn seed=4] step=701 ep=25 mean_ret(25)=28.1 eps=1.000
+[dqn seed=4] step=1370 ep=50 mean_ret(25)=26.8 eps=0.156
+[dqn seed=4] step=5323 ep=75 mean_ret(25)=158.1 eps=0.050
+[dqn seed=4] step=11145 ep=100 mean_ret(25)=232.9 eps=0.050
+[dqn seed=4] step=15972 ep=125 mean_ret(25)=193.1 eps=0.050
+[dqn seed=4] step=20136 ep=150 mean_ret(25)=166.6 eps=0.050
+[dqn seed=4] step=24248 ep=175 mean_ret(25)=164.5 eps=0.050
+[dqn seed=4] step=28142 ep=200 mean_ret(25)=155.8 eps=0.050
+[dqn seed=4] step=32262 ep=225 mean_ret(25)=164.8 eps=0.050
+[dqn seed=4] step=37322 ep=250 mean_ret(25)=202.4 eps=0.050
+[dqn seed=4] step=43022 ep=275 mean_ret(25)=228.0 eps=0.050
+Saved: ./logs/CartPole-v1_dqn_seed4.npz  (298 episodes)
+=== CartPole-v1 variant=dqn seed=5 ===
+[dqn seed=5] step=583 ep=25 mean_ret(25)=23.4 eps=1.000
+[dqn seed=5] step=1145 ep=50 mean_ret(25)=22.5 eps=0.481
+[dqn seed=5] step=1434 ep=75 mean_ret(25)=11.6 eps=0.113
+[dqn seed=5] step=1795 ep=100 mean_ret(25)=14.4 eps=0.050
+[dqn seed=5] step=5257 ep=125 mean_ret(25)=138.5 eps=0.050
+[dqn seed=5] step=9811 ep=150 mean_ret(25)=182.2 eps=0.050
+[dqn seed=5] step=14653 ep=175 mean_ret(25)=193.7 eps=0.050
+[dqn seed=5] step=19131 ep=200 mean_ret(25)=179.1 eps=0.050
+[dqn seed=5] step=23434 ep=225 mean_ret(25)=172.1 eps=0.050
+[dqn seed=5] step=27914 ep=250 mean_ret(25)=179.2 eps=0.050
+[dqn seed=5] step=33121 ep=275 mean_ret(25)=208.3 eps=0.050
+[dqn seed=5] step=40732 ep=300 mean_ret(25)=304.4 eps=0.050
+Saved: ./logs/CartPole-v1_dqn_seed5.npz  (321 episodes)
+=== CartPole-v1 variant=dqn seed=6 ===
+[dqn seed=6] step=629 ep=25 mean_ret(25)=25.2 eps=1.000
+[dqn seed=6] step=1088 ep=50 mean_ret(25)=18.4 eps=0.640
+[dqn seed=6] step=1389 ep=75 mean_ret(25)=12.0 eps=0.142
+[dqn seed=6] step=1752 ep=100 mean_ret(25)=14.5 eps=0.050
+[dqn seed=6] step=3661 ep=125 mean_ret(25)=76.4 eps=0.050
+[dqn seed=6] step=8570 ep=150 mean_ret(25)=196.4 eps=0.050
+[dqn seed=6] step=12664 ep=175 mean_ret(25)=163.8 eps=0.050
+[dqn seed=6] step=16663 ep=200 mean_ret(25)=160.0 eps=0.050
+[dqn seed=6] step=20372 ep=225 mean_ret(25)=148.4 eps=0.050
+[dqn seed=6] step=23868 ep=250 mean_ret(25)=139.8 eps=0.050
+[dqn seed=6] step=27523 ep=275 mean_ret(25)=146.2 eps=0.050
+[dqn seed=6] step=31727 ep=300 mean_ret(25)=168.2 eps=0.050
+[dqn seed=6] step=36188 ep=325 mean_ret(25)=178.4 eps=0.050
+[dqn seed=6] step=42910 ep=350 mean_ret(25)=268.9 eps=0.050
+Saved: ./logs/CartPole-v1_dqn_seed6.npz  (365 episodes)
+=== CartPole-v1 variant=dqn seed=7 ===
+[dqn seed=7] step=624 ep=25 mean_ret(25)=25.0 eps=1.000
+[dqn seed=7] step=1089 ep=50 mean_ret(25)=18.6 eps=0.637
+[dqn seed=7] step=1414 ep=75 mean_ret(25)=13.0 eps=0.125
+[dqn seed=7] step=1730 ep=100 mean_ret(25)=12.6 eps=0.050
+[dqn seed=7] step=7436 ep=125 mean_ret(25)=228.2 eps=0.050
+[dqn seed=7] step=13937 ep=150 mean_ret(25)=260.0 eps=0.050
+[dqn seed=7] step=21289 ep=175 mean_ret(25)=294.1 eps=0.050
+[dqn seed=7] step=26707 ep=200 mean_ret(25)=216.7 eps=0.050
+[dqn seed=7] step=31877 ep=225 mean_ret(25)=206.8 eps=0.050
+[dqn seed=7] step=41455 ep=250 mean_ret(25)=383.1 eps=0.050
+Saved: ./logs/CartPole-v1_dqn_seed7.npz  (269 episodes)
+=== CartPole-v1 variant=dqn seed=8 ===
+[dqn seed=8] step=708 ep=25 mean_ret(25)=28.4 eps=1.000
+[dqn seed=8] step=1182 ep=50 mean_ret(25)=19.0 eps=0.400
+[dqn seed=8] step=1582 ep=75 mean_ret(25)=16.0 eps=0.054
+[dqn seed=8] step=4269 ep=100 mean_ret(25)=107.5 eps=0.050
+[dqn seed=8] step=10051 ep=125 mean_ret(25)=231.3 eps=0.050
+[dqn seed=8] step=15449 ep=150 mean_ret(25)=215.9 eps=0.050
+[dqn seed=8] step=20081 ep=175 mean_ret(25)=185.3 eps=0.050
+[dqn seed=8] step=23992 ep=200 mean_ret(25)=156.4 eps=0.050
+[dqn seed=8] step=27758 ep=225 mean_ret(25)=150.6 eps=0.050
+[dqn seed=8] step=31923 ep=250 mean_ret(25)=166.6 eps=0.050
+[dqn seed=8] step=37041 ep=275 mean_ret(25)=204.7 eps=0.050
+[dqn seed=8] step=45059 ep=300 mean_ret(25)=320.7 eps=0.050
+Saved: ./logs/CartPole-v1_dqn_seed8.npz  (315 episodes)
+=== CartPole-v1 variant=dqn seed=9 ===
+[dqn seed=9] step=669 ep=25 mean_ret(25)=26.8 eps=1.000
+[dqn seed=9] step=1164 ep=50 mean_ret(25)=19.8 eps=0.437
+[dqn seed=9] step=1530 ep=75 mean_ret(25)=14.6 eps=0.070
+[dqn seed=9] step=3293 ep=100 mean_ret(25)=70.5 eps=0.050
+[dqn seed=9] step=8991 ep=125 mean_ret(25)=227.9 eps=0.050
+[dqn seed=9] step=14322 ep=150 mean_ret(25)=213.2 eps=0.050
+[dqn seed=9] step=18043 ep=175 mean_ret(25)=148.8 eps=0.050
+[dqn seed=9] step=21585 ep=200 mean_ret(25)=141.7 eps=0.050
+[dqn seed=9] step=25153 ep=225 mean_ret(25)=142.7 eps=0.050
+[dqn seed=9] step=29260 ep=250 mean_ret(25)=164.3 eps=0.050
+[dqn seed=9] step=33714 ep=275 mean_ret(25)=178.2 eps=0.050
+[dqn seed=9] step=39250 ep=300 mean_ret(25)=221.4 eps=0.050
+[dqn seed=9] step=48031 ep=325 mean_ret(25)=351.2 eps=0.050
+Saved: ./logs/CartPole-v1_dqn_seed9.npz  (328 episodes)
+=== CartPole-v1 variant=ddqn seed=0 ===
+[ddqn seed=0] step=599 ep=25 mean_ret(25)=24.0 eps=1.000
+[ddqn seed=0] step=1133 ep=50 mean_ret(25)=21.4 eps=0.511
+[ddqn seed=0] step=1470 ep=75 mean_ret(25)=13.5 eps=0.094
+[ddqn seed=0] step=3409 ep=100 mean_ret(25)=77.6 eps=0.050
+[ddqn seed=0] step=8204 ep=125 mean_ret(25)=191.8 eps=0.050
+[ddqn seed=0] step=11847 ep=150 mean_ret(25)=145.7 eps=0.050
+[ddqn seed=0] step=15822 ep=175 mean_ret(25)=159.0 eps=0.050
+[ddqn seed=0] step=20788 ep=200 mean_ret(25)=198.6 eps=0.050
+[ddqn seed=0] step=25624 ep=225 mean_ret(25)=193.4 eps=0.050
+[ddqn seed=0] step=32838 ep=250 mean_ret(25)=288.6 eps=0.050
+[ddqn seed=0] step=41637 ep=275 mean_ret(25)=352.0 eps=0.050
+Saved: ./logs/CartPole-v1_ddqn_seed0.npz  (292 episodes)
+=== CartPole-v1 variant=ddqn seed=1 ===
+[ddqn seed=1] step=529 ep=25 mean_ret(25)=21.2 eps=1.000
+[ddqn seed=1] step=1113 ep=50 mean_ret(25)=23.4 eps=0.565
+[ddqn seed=1] step=2150 ep=75 mean_ret(25)=41.5 eps=0.050
+[ddqn seed=1] step=7035 ep=100 mean_ret(25)=195.4 eps=0.050
+[ddqn seed=1] step=11421 ep=125 mean_ret(25)=175.4 eps=0.050
+[ddqn seed=1] step=15292 ep=150 mean_ret(25)=154.8 eps=0.050
+[ddqn seed=1] step=19886 ep=175 mean_ret(25)=183.8 eps=0.050
+[ddqn seed=1] step=24067 ep=200 mean_ret(25)=167.2 eps=0.050
+[ddqn seed=1] step=28361 ep=225 mean_ret(25)=171.8 eps=0.050
+[ddqn seed=1] step=32915 ep=250 mean_ret(25)=182.2 eps=0.050
+[ddqn seed=1] step=37579 ep=275 mean_ret(25)=186.6 eps=0.050
+[ddqn seed=1] step=44906 ep=300 mean_ret(25)=293.1 eps=0.050
+Saved: ./logs/CartPole-v1_ddqn_seed1.npz  (319 episodes)
+=== CartPole-v1 variant=ddqn seed=2 ===
+[ddqn seed=2] step=597 ep=25 mean_ret(25)=23.9 eps=1.000
+[ddqn seed=2] step=1113 ep=50 mean_ret(25)=20.6 eps=0.565
+[ddqn seed=2] step=1397 ep=75 mean_ret(25)=11.4 eps=0.136
+[ddqn seed=2] step=2193 ep=100 mean_ret(25)=31.8 eps=0.050
+[ddqn seed=2] step=8194 ep=125 mean_ret(25)=240.0 eps=0.050
+[ddqn seed=2] step=13915 ep=150 mean_ret(25)=228.8 eps=0.050
+[ddqn seed=2] step=18729 ep=175 mean_ret(25)=192.6 eps=0.050
+[ddqn seed=2] step=22945 ep=200 mean_ret(25)=168.6 eps=0.050
+[ddqn seed=2] step=27808 ep=225 mean_ret(25)=194.5 eps=0.050
+[ddqn seed=2] step=35285 ep=250 mean_ret(25)=299.1 eps=0.050
+[ddqn seed=2] step=45515 ep=275 mean_ret(25)=409.2 eps=0.050
+Saved: ./logs/CartPole-v1_ddqn_seed2.npz  (288 episodes)
+=== CartPole-v1 variant=ddqn seed=3 ===
+[ddqn seed=3] step=572 ep=25 mean_ret(25)=22.9 eps=1.000
+[ddqn seed=3] step=1076 ep=50 mean_ret(25)=20.2 eps=0.680
+[ddqn seed=3] step=1417 ep=75 mean_ret(25)=13.6 eps=0.123
+[ddqn seed=3] step=1757 ep=100 mean_ret(25)=13.6 eps=0.050
+[ddqn seed=3] step=6314 ep=125 mean_ret(25)=182.3 eps=0.050
+[ddqn seed=3] step=11041 ep=150 mean_ret(25)=189.1 eps=0.050
+[ddqn seed=3] step=15917 ep=175 mean_ret(25)=195.0 eps=0.050
+[ddqn seed=3] step=20260 ep=200 mean_ret(25)=173.7 eps=0.050
+[ddqn seed=3] step=24989 ep=225 mean_ret(25)=189.2 eps=0.050
+[ddqn seed=3] step=29056 ep=250 mean_ret(25)=162.7 eps=0.050
+[ddqn seed=3] step=33617 ep=275 mean_ret(25)=182.4 eps=0.050
+[ddqn seed=3] step=38250 ep=300 mean_ret(25)=185.3 eps=0.050
+[ddqn seed=3] step=43296 ep=325 mean_ret(25)=201.8 eps=0.050
+[ddqn seed=3] step=48825 ep=350 mean_ret(25)=221.2 eps=0.050
+Saved: ./logs/CartPole-v1_ddqn_seed3.npz  (355 episodes)
+=== CartPole-v1 variant=ddqn seed=4 ===
+[ddqn seed=4] step=554 ep=25 mean_ret(25)=22.2 eps=1.000
+[ddqn seed=4] step=1033 ep=50 mean_ret(25)=19.2 eps=0.843
+[ddqn seed=4] step=2925 ep=75 mean_ret(25)=75.7 eps=0.050
+[ddqn seed=4] step=8110 ep=100 mean_ret(25)=207.4 eps=0.050
+[ddqn seed=4] step=13410 ep=125 mean_ret(25)=212.0 eps=0.050
+[ddqn seed=4] step=18026 ep=150 mean_ret(25)=184.6 eps=0.050
+[ddqn seed=4] step=22461 ep=175 mean_ret(25)=177.4 eps=0.050
+[ddqn seed=4] step=26509 ep=200 mean_ret(25)=161.9 eps=0.050
+[ddqn seed=4] step=31263 ep=225 mean_ret(25)=190.2 eps=0.050
+[ddqn seed=4] step=41744 ep=250 mean_ret(25)=419.2 eps=0.050
+[ddqn seed=4] step=49047 ep=275 mean_ret(25)=292.1 eps=0.050
+Saved: ./logs/CartPole-v1_ddqn_seed4.npz  (277 episodes)
+=== CartPole-v1 variant=ddqn seed=5 ===
+[ddqn seed=5] step=688 ep=25 mean_ret(25)=27.6 eps=1.000
+[ddqn seed=5] step=1186 ep=50 mean_ret(25)=19.9 eps=0.392
+[ddqn seed=5] step=1504 ep=75 mean_ret(25)=12.7 eps=0.080
+[ddqn seed=5] step=4082 ep=100 mean_ret(25)=103.1 eps=0.050
+[ddqn seed=5] step=8867 ep=125 mean_ret(25)=191.4 eps=0.050
+[ddqn seed=5] step=13896 ep=150 mean_ret(25)=201.2 eps=0.050
+[ddqn seed=5] step=18413 ep=175 mean_ret(25)=180.7 eps=0.050
+[ddqn seed=5] step=23176 ep=200 mean_ret(25)=190.5 eps=0.050
+[ddqn seed=5] step=29054 ep=225 mean_ret(25)=235.1 eps=0.050
+[ddqn seed=5] step=34923 ep=250 mean_ret(25)=234.8 eps=0.050
+[ddqn seed=5] step=42212 ep=275 mean_ret(25)=291.6 eps=0.050
+Saved: ./logs/CartPole-v1_ddqn_seed5.npz  (291 episodes)
+=== CartPole-v1 variant=ddqn seed=6 ===
+[ddqn seed=6] step=473 ep=25 mean_ret(25)=19.0 eps=1.000
+[ddqn seed=6] step=1099 ep=50 mean_ret(25)=25.0 eps=0.606
+[ddqn seed=6] step=2941 ep=75 mean_ret(25)=73.7 eps=0.050
+[ddqn seed=6] step=8467 ep=100 mean_ret(25)=221.0 eps=0.050
+[ddqn seed=6] step=13584 ep=125 mean_ret(25)=204.7 eps=0.050
+[ddqn seed=6] step=18108 ep=150 mean_ret(25)=181.0 eps=0.050
+[ddqn seed=6] step=22866 ep=175 mean_ret(25)=190.3 eps=0.050
+[ddqn seed=6] step=28118 ep=200 mean_ret(25)=210.1 eps=0.050
+[ddqn seed=6] step=34570 ep=225 mean_ret(25)=258.1 eps=0.050
+[ddqn seed=6] step=40893 ep=250 mean_ret(25)=252.9 eps=0.050
+[ddqn seed=6] step=49062 ep=275 mean_ret(25)=326.8 eps=0.050
+Saved: ./logs/CartPole-v1_ddqn_seed6.npz  (277 episodes)
+=== CartPole-v1 variant=ddqn seed=7 ===
+[ddqn seed=7] step=571 ep=25 mean_ret(25)=22.9 eps=1.000
+[ddqn seed=7] step=1156 ep=50 mean_ret(25)=23.4 eps=0.455
+[ddqn seed=7] step=1477 ep=75 mean_ret(25)=12.8 eps=0.091
+[ddqn seed=7] step=1748 ep=100 mean_ret(25)=10.8 eps=0.050
+[ddqn seed=7] step=3822 ep=125 mean_ret(25)=83.0 eps=0.050
+[ddqn seed=7] step=9436 ep=150 mean_ret(25)=224.6 eps=0.050
+[ddqn seed=7] step=14587 ep=175 mean_ret(25)=206.0 eps=0.050
+[ddqn seed=7] step=19591 ep=200 mean_ret(25)=200.2 eps=0.050
+[ddqn seed=7] step=24204 ep=225 mean_ret(25)=184.5 eps=0.050
+[ddqn seed=7] step=29278 ep=250 mean_ret(25)=203.0 eps=0.050
+[ddqn seed=7] step=34257 ep=275 mean_ret(25)=199.2 eps=0.050
+[ddqn seed=7] step=39755 ep=300 mean_ret(25)=219.9 eps=0.050
+[ddqn seed=7] step=48155 ep=325 mean_ret(25)=336.0 eps=0.050
+Saved: ./logs/CartPole-v1_ddqn_seed7.npz  (329 episodes)
+=== CartPole-v1 variant=ddqn seed=8 ===
+[ddqn seed=8] step=538 ep=25 mean_ret(25)=21.6 eps=1.000
+[ddqn seed=8] step=1009 ep=50 mean_ret(25)=18.8 eps=0.951
+[ddqn seed=8] step=1394 ep=75 mean_ret(25)=15.4 eps=0.138
+[ddqn seed=8] step=1676 ep=100 mean_ret(25)=11.3 eps=0.050
+[ddqn seed=8] step=4822 ep=125 mean_ret(25)=125.8 eps=0.050
+[ddqn seed=8] step=10630 ep=150 mean_ret(25)=232.3 eps=0.050
+[ddqn seed=8] step=15884 ep=175 mean_ret(25)=210.2 eps=0.050
+[ddqn seed=8] step=21039 ep=200 mean_ret(25)=206.2 eps=0.050
+[ddqn seed=8] step=26069 ep=225 mean_ret(25)=201.2 eps=0.050
+[ddqn seed=8] step=31460 ep=250 mean_ret(25)=215.6 eps=0.050
+[ddqn seed=8] step=37212 ep=275 mean_ret(25)=230.1 eps=0.050
+[ddqn seed=8] step=47334 ep=300 mean_ret(25)=404.9 eps=0.050
+Saved: ./logs/CartPole-v1_ddqn_seed8.npz  (308 episodes)
+=== CartPole-v1 variant=ddqn seed=9 ===
+[ddqn seed=9] step=628 ep=25 mean_ret(25)=25.2 eps=1.000
+[ddqn seed=9] step=1247 ep=50 mean_ret(25)=24.8 eps=0.288
+[ddqn seed=9] step=2372 ep=75 mean_ret(25)=45.0 eps=0.050
+[ddqn seed=9] step=8241 ep=100 mean_ret(25)=234.8 eps=0.050
+[ddqn seed=9] step=13124 ep=125 mean_ret(25)=195.3 eps=0.050
+[ddqn seed=9] step=17488 ep=150 mean_ret(25)=174.6 eps=0.050
+[ddqn seed=9] step=21676 ep=175 mean_ret(25)=167.5 eps=0.050
+[ddqn seed=9] step=26166 ep=200 mean_ret(25)=179.6 eps=0.050
+[ddqn seed=9] step=31009 ep=225 mean_ret(25)=193.7 eps=0.050
+[ddqn seed=9] step=37471 ep=250 mean_ret(25)=258.5 eps=0.050
+[ddqn seed=9] step=47903 ep=275 mean_ret(25)=417.3 eps=0.050
+Saved: ./logs/CartPole-v1_ddqn_seed9.npz  (283 episodes)
+=== CartPole-v1 variant=ddqn_per seed=0 ===
+[ddqn_per seed=0] step=516 ep=25 mean_ret(25)=20.7 eps=1.000
+[ddqn_per seed=0] step=1128 ep=50 mean_ret(25)=24.5 eps=0.524
+[ddqn_per seed=0] step=1485 ep=75 mean_ret(25)=14.3 eps=0.088
+[ddqn_per seed=0] step=2891 ep=100 mean_ret(25)=56.2 eps=0.050
+[ddqn_per seed=0] step=7100 ep=125 mean_ret(25)=168.4 eps=0.050
+[ddqn_per seed=0] step=11712 ep=150 mean_ret(25)=184.5 eps=0.050
+[ddqn_per seed=0] step=16789 ep=175 mean_ret(25)=203.1 eps=0.050
+[ddqn_per seed=0] step=22829 ep=200 mean_ret(25)=241.6 eps=0.050
+[ddqn_per seed=0] step=26566 ep=225 mean_ret(25)=149.5 eps=0.050
+[ddqn_per seed=0] step=30546 ep=250 mean_ret(25)=159.2 eps=0.050
+[ddqn_per seed=0] step=41665 ep=275 mean_ret(25)=444.8 eps=0.050
+Saved: ./logs/CartPole-v1_ddqn_per_seed0.npz  (294 episodes)
+=== CartPole-v1 variant=ddqn_per seed=1 ===
+[ddqn_per seed=1] step=481 ep=25 mean_ret(25)=19.3 eps=1.000
+[ddqn_per seed=1] step=971 ep=50 mean_ret(25)=19.6 eps=1.000
+[ddqn_per seed=1] step=1367 ep=75 mean_ret(25)=15.8 eps=0.158
+[ddqn_per seed=1] step=2735 ep=100 mean_ret(25)=54.7 eps=0.050
+[ddqn_per seed=1] step=7371 ep=125 mean_ret(25)=185.4 eps=0.050
+[ddqn_per seed=1] step=11568 ep=150 mean_ret(25)=167.9 eps=0.050
+[ddqn_per seed=1] step=15475 ep=175 mean_ret(25)=156.3 eps=0.050
+[ddqn_per seed=1] step=19639 ep=200 mean_ret(25)=166.6 eps=0.050
+[ddqn_per seed=1] step=24112 ep=225 mean_ret(25)=178.9 eps=0.050
+[ddqn_per seed=1] step=28548 ep=250 mean_ret(25)=177.4 eps=0.050
+[ddqn_per seed=1] step=33346 ep=275 mean_ret(25)=191.9 eps=0.050
+[ddqn_per seed=1] step=43717 ep=300 mean_ret(25)=414.8 eps=0.050
+Saved: ./logs/CartPole-v1_ddqn_per_seed1.npz  (313 episodes)
+=== CartPole-v1 variant=ddqn_per seed=2 ===
+[ddqn_per seed=2] step=560 ep=25 mean_ret(25)=22.4 eps=1.000
+[ddqn_per seed=2] step=1104 ep=50 mean_ret(25)=21.8 eps=0.591
+[ddqn_per seed=2] step=1405 ep=75 mean_ret(25)=12.0 eps=0.131
+[ddqn_per seed=2] step=1744 ep=100 mean_ret(25)=13.6 eps=0.050
+[ddqn_per seed=2] step=6158 ep=125 mean_ret(25)=176.6 eps=0.050
+[ddqn_per seed=2] step=10465 ep=150 mean_ret(25)=172.3 eps=0.050
+[ddqn_per seed=2] step=13398 ep=175 mean_ret(25)=117.3 eps=0.050
+[ddqn_per seed=2] step=16273 ep=200 mean_ret(25)=115.0 eps=0.050
+[ddqn_per seed=2] step=19386 ep=225 mean_ret(25)=124.5 eps=0.050
+[ddqn_per seed=2] step=23017 ep=250 mean_ret(25)=145.2 eps=0.050
+[ddqn_per seed=2] step=28366 ep=275 mean_ret(25)=214.0 eps=0.050
+[ddqn_per seed=2] step=37649 ep=300 mean_ret(25)=371.3 eps=0.050
+[ddqn_per seed=2] step=44526 ep=325 mean_ret(25)=275.1 eps=0.050
+Saved: ./logs/CartPole-v1_ddqn_per_seed2.npz  (343 episodes)
+=== CartPole-v1 variant=ddqn_per seed=3 ===
+[ddqn_per seed=3] step=517 ep=25 mean_ret(25)=20.7 eps=1.000
+[ddqn_per seed=3] step=1068 ep=50 mean_ret(25)=22.0 eps=0.708
+[ddqn_per seed=3] step=2025 ep=75 mean_ret(25)=38.3 eps=0.050
+[ddqn_per seed=3] step=7951 ep=100 mean_ret(25)=237.0 eps=0.050
+[ddqn_per seed=3] step=11720 ep=125 mean_ret(25)=150.8 eps=0.050
+[ddqn_per seed=3] step=15367 ep=150 mean_ret(25)=145.9 eps=0.050
+[ddqn_per seed=3] step=18628 ep=175 mean_ret(25)=130.4 eps=0.050
+[ddqn_per seed=3] step=22125 ep=200 mean_ret(25)=139.9 eps=0.050
+[ddqn_per seed=3] step=25945 ep=225 mean_ret(25)=152.8 eps=0.050
+[ddqn_per seed=3] step=31670 ep=250 mean_ret(25)=229.0 eps=0.050
+[ddqn_per seed=3] step=43073 ep=275 mean_ret(25)=456.1 eps=0.050
+Saved: ./logs/CartPole-v1_ddqn_per_seed3.npz  (288 episodes)
+=== CartPole-v1 variant=ddqn_per seed=4 ===
+[ddqn_per seed=4] step=564 ep=25 mean_ret(25)=22.6 eps=1.000
+[ddqn_per seed=4] step=1118 ep=50 mean_ret(25)=22.2 eps=0.551
+[ddqn_per seed=4] step=1729 ep=75 mean_ret(25)=24.4 eps=0.050
+[ddqn_per seed=4] step=5736 ep=100 mean_ret(25)=160.3 eps=0.050
+[ddqn_per seed=4] step=8992 ep=125 mean_ret(25)=130.2 eps=0.050
+[ddqn_per seed=4] step=12067 ep=150 mean_ret(25)=123.0 eps=0.050
+[ddqn_per seed=4] step=15769 ep=175 mean_ret(25)=148.1 eps=0.050
+[ddqn_per seed=4] step=19612 ep=200 mean_ret(25)=153.7 eps=0.050
+[ddqn_per seed=4] step=23703 ep=225 mean_ret(25)=163.6 eps=0.050
+[ddqn_per seed=4] step=32907 ep=250 mean_ret(25)=368.2 eps=0.050
+[ddqn_per seed=4] step=40639 ep=275 mean_ret(25)=309.3 eps=0.050
+Saved: ./logs/CartPole-v1_ddqn_per_seed4.npz  (294 episodes)
+=== CartPole-v1 variant=ddqn_per seed=5 ===
+[ddqn_per seed=5] step=532 ep=25 mean_ret(25)=21.3 eps=1.000
+[ddqn_per seed=5] step=1087 ep=50 mean_ret(25)=22.2 eps=0.643
+[ddqn_per seed=5] step=1372 ep=75 mean_ret(25)=11.4 eps=0.154
+[ddqn_per seed=5] step=1657 ep=100 mean_ret(25)=11.4 eps=0.050
+[ddqn_per seed=5] step=3518 ep=125 mean_ret(25)=74.4 eps=0.050
+[ddqn_per seed=5] step=7743 ep=150 mean_ret(25)=169.0 eps=0.050
+[ddqn_per seed=5] step=10999 ep=175 mean_ret(25)=130.2 eps=0.050
+[ddqn_per seed=5] step=15263 ep=200 mean_ret(25)=170.6 eps=0.050
+[ddqn_per seed=5] step=18943 ep=225 mean_ret(25)=147.2 eps=0.050
+[ddqn_per seed=5] step=26187 ep=250 mean_ret(25)=289.8 eps=0.050
+[ddqn_per seed=5] step=33223 ep=275 mean_ret(25)=281.4 eps=0.050
+[ddqn_per seed=5] step=35598 ep=300 mean_ret(25)=95.0 eps=0.050
+[ddqn_per seed=5] step=38046 ep=325 mean_ret(25)=97.9 eps=0.050
+[ddqn_per seed=5] step=40954 ep=350 mean_ret(25)=116.3 eps=0.050
+[ddqn_per seed=5] step=47881 ep=375 mean_ret(25)=277.1 eps=0.050
+Saved: ./logs/CartPole-v1_ddqn_per_seed5.npz  (379 episodes)
+=== CartPole-v1 variant=ddqn_per seed=6 ===
+[ddqn_per seed=6] step=495 ep=25 mean_ret(25)=19.8 eps=1.000
+[ddqn_per seed=6] step=1079 ep=50 mean_ret(25)=23.4 eps=0.670
+[ddqn_per seed=6] step=1421 ep=75 mean_ret(25)=13.7 eps=0.121
+[ddqn_per seed=6] step=1749 ep=100 mean_ret(25)=13.1 eps=0.050
+[ddqn_per seed=6] step=4798 ep=125 mean_ret(25)=122.0 eps=0.050
+[ddqn_per seed=6] step=9725 ep=150 mean_ret(25)=197.1 eps=0.050
+[ddqn_per seed=6] step=13681 ep=175 mean_ret(25)=158.2 eps=0.050
+[ddqn_per seed=6] step=17364 ep=200 mean_ret(25)=147.3 eps=0.050
+[ddqn_per seed=6] step=21284 ep=225 mean_ret(25)=156.8 eps=0.050
+[ddqn_per seed=6] step=25020 ep=250 mean_ret(25)=149.4 eps=0.050
+[ddqn_per seed=6] step=28801 ep=275 mean_ret(25)=151.2 eps=0.050
+[ddqn_per seed=6] step=33883 ep=300 mean_ret(25)=203.3 eps=0.050
+[ddqn_per seed=6] step=43697 ep=325 mean_ret(25)=392.6 eps=0.050
+Saved: ./logs/CartPole-v1_ddqn_per_seed6.npz  (341 episodes)
+=== CartPole-v1 variant=ddqn_per seed=7 ===
+[ddqn_per seed=7] step=682 ep=25 mean_ret(25)=27.3 eps=1.000
+[ddqn_per seed=7] step=1116 ep=50 mean_ret(25)=17.4 eps=0.556
+[ddqn_per seed=7] step=1388 ep=75 mean_ret(25)=10.9 eps=0.142
+[ddqn_per seed=7] step=1668 ep=100 mean_ret(25)=11.2 eps=0.050
+[ddqn_per seed=7] step=6018 ep=125 mean_ret(25)=174.0 eps=0.050
+[ddqn_per seed=7] step=10859 ep=150 mean_ret(25)=193.6 eps=0.050
+[ddqn_per seed=7] step=14138 ep=175 mean_ret(25)=131.2 eps=0.050
+[ddqn_per seed=7] step=17915 ep=200 mean_ret(25)=151.1 eps=0.050
+[ddqn_per seed=7] step=21180 ep=225 mean_ret(25)=130.6 eps=0.050
+[ddqn_per seed=7] step=24749 ep=250 mean_ret(25)=142.8 eps=0.050
+[ddqn_per seed=7] step=31137 ep=275 mean_ret(25)=255.5 eps=0.050
+[ddqn_per seed=7] step=39114 ep=300 mean_ret(25)=319.1 eps=0.050
+[ddqn_per seed=7] step=49300 ep=325 mean_ret(25)=407.4 eps=0.050
+Saved: ./logs/CartPole-v1_ddqn_per_seed7.npz  (327 episodes)
+=== CartPole-v1 variant=ddqn_per seed=8 ===
+[ddqn_per seed=8] step=662 ep=25 mean_ret(25)=26.5 eps=1.000
+[ddqn_per seed=8] step=1248 ep=50 mean_ret(25)=23.4 eps=0.287
+[ddqn_per seed=8] step=3442 ep=75 mean_ret(25)=87.8 eps=0.050
+[ddqn_per seed=8] step=8277 ep=100 mean_ret(25)=193.4 eps=0.050
+[ddqn_per seed=8] step=11877 ep=125 mean_ret(25)=144.0 eps=0.050
+[ddqn_per seed=8] step=15131 ep=150 mean_ret(25)=130.2 eps=0.050
+[ddqn_per seed=8] step=18914 ep=175 mean_ret(25)=151.3 eps=0.050
+[ddqn_per seed=8] step=23796 ep=200 mean_ret(25)=195.3 eps=0.050
+[ddqn_per seed=8] step=30182 ep=225 mean_ret(25)=255.4 eps=0.050
+[ddqn_per seed=8] step=34345 ep=250 mean_ret(25)=166.5 eps=0.050
+[ddqn_per seed=8] step=42465 ep=275 mean_ret(25)=324.8 eps=0.050
+Saved: ./logs/CartPole-v1_ddqn_per_seed8.npz  (290 episodes)
+=== CartPole-v1 variant=ddqn_per seed=9 ===
+[ddqn_per seed=9] step=515 ep=25 mean_ret(25)=20.6 eps=1.000
+[ddqn_per seed=9] step=1022 ep=50 mean_ret(25)=20.3 eps=0.891
+[ddqn_per seed=9] step=1421 ep=75 mean_ret(25)=16.0 eps=0.121
+[ddqn_per seed=9] step=4139 ep=100 mean_ret(25)=108.7 eps=0.050
+[ddqn_per seed=9] step=8183 ep=125 mean_ret(25)=161.8 eps=0.050
+[ddqn_per seed=9] step=11241 ep=150 mean_ret(25)=122.3 eps=0.050
+[ddqn_per seed=9] step=14327 ep=175 mean_ret(25)=123.4 eps=0.050
+[ddqn_per seed=9] step=17464 ep=200 mean_ret(25)=125.5 eps=0.050
+[ddqn_per seed=9] step=21294 ep=225 mean_ret(25)=153.2 eps=0.050
+[ddqn_per seed=9] step=25192 ep=250 mean_ret(25)=155.9 eps=0.050
+[ddqn_per seed=9] step=32145 ep=275 mean_ret(25)=278.1 eps=0.050
+[ddqn_per seed=9] step=42340 ep=300 mean_ret(25)=407.8 eps=0.050
+Saved: ./logs/CartPole-v1_ddqn_per_seed9.npz  (318 episodes)
+All CartPole runs finished.
